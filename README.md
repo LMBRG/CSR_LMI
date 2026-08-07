@@ -78,8 +78,13 @@ Four living docs, all at the repo root. Edit them; do not add new ones.
 
 ## Notes
 
-Repository: `TODO-VERIFY` — to be created under the `RMS-CES` group on `gitlab.us.lmco.com`. Note that the local directory is named `lmco.ces.csr`, which will not match the repository path or the eventual BSP application name.
+Repository: **https://gitlab.us.lmco.com/rms-prr-2023/ces-csr** (private).
 
-Branch convention: `TODO-VERIFY`.
+Two name mismatches worth knowing about, neither of them an error:
+
+- The GitLab group displays as **RMS-CES** but its path is `rms-prr-2023`. Every sibling CES repo lives under that same path.
+- The local working directory is `lmco.ces.csr`, which matches neither the repository name (`ces-csr`) nor the eventual BSP application name.
+
+Branch: `main` is the default and currently the only branch. No branching convention has been agreed — `TODO-VERIFY`.
 
 Developer of record: `TODO-VERIFY`.

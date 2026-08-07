@@ -80,9 +80,16 @@ a source document, and little else.
 See AGENT_ONBOARDING.md section 7.
 
 ### Source control
-Remote: TODO-VERIFY - to be created under the RMS-CES group on
-gitlab.us.lmco.com. Branch convention TODO-VERIFY; confirm before assuming.
-Pull latest before starting. Do not push with conflicting local state.
+Remote: https://gitlab.us.lmco.com/rms-prr-2023/ces-csr.git (private). The group
+displays as RMS-CES but its path is rms-prr-2023 - name and path do not match,
+and every sibling CES repo lives under that same path.
+
+Default branch main, currently the only branch. No branching convention has been
+agreed - TODO-VERIFY before assuming one. Pull latest before starting. Do not
+push with conflicting local state.
+
+Never put a token in the remote URL or in .git/config. A sibling repo in this
+workspace has one embedded in its origin URL; do not copy that pattern.
 
 
 ================================================================================

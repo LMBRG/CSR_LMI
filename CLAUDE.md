@@ -43,7 +43,7 @@ Run **`/onboard`** for full orientation, including a check that you actually rea
 
 ## Working rules
 
-- Remote: `TODO-VERIFY` (to be created under the `RMS-CES` group on `gitlab.us.lmco.com`). Branch convention `TODO-VERIFY` — confirm before assuming.
+- Remote: `https://gitlab.us.lmco.com/rms-prr-2023/ces-csr.git` (private; the group displays as **RMS-CES** but its path is `rms-prr-2023`). Default branch `main`, currently the only one — branching convention `TODO-VERIFY`.
 - Smallest change that solves the problem. Check in before major changes.
 - Update the affected living docs as part of every task.
 - Push back on ideas that are technically problematic.

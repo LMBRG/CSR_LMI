@@ -127,7 +127,7 @@ lmco.ces.csr/
 
 **There is no `webapp/`, no `manifest.json`, no `package.json`, and no npm scripts.** Nothing has been built. Do not add a `manifest.json` until the service URI and BSP application name are confirmed on-system — writing a plausible-looking one is exactly the failure mode these docs exist to prevent.
 
-**Git:** `TODO-VERIFY` — remote to be recorded here once the project is created under the `RMS-CES` group on `gitlab.us.lmco.com`. Sibling CES repos use a `main`-plus-feature-branch convention; confirm before assuming.
+**Git:** `https://gitlab.us.lmco.com/rms-prr-2023/ces-csr.git` — private, default branch `main`. Note the group displays as **RMS-CES** but its path is `rms-prr-2023`; the name and the path do not match, and every sibling CES repo lives under that same path. `main` is currently the only branch and no branching convention has been agreed — `TODO-VERIFY` before assuming one.
 
 ### Proposed DDIC tables (specified, none created)
 
