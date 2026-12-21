@@ -35,7 +35,8 @@ newest first. Agents: read the **Open flags** section before starting any task.
 ## Log
 
 ### 2026-12-21 — GitLab mirror brought in line with CSR_LMI
-- Two remotes: `origin` = GitHub `ud4090v/CSR_LMI` (primary) and `gitlab` =
+- Two remotes: `origin` = GitHub `LMBRG/CSR_LMI` (primary; moved from
+  `ud4090v/CSR_LMI`, which redirects) and `gitlab` =
   `gitlab.us.lmco.com/rms-prr-2023/ces-csr`. Push `main` to both.
 - GitLab `main` had diverged at `2477f24` with an Aug-2026 "no code yet"
   scaffold (its own CLAUDE.md / AGENT_ONBOARDING.md / UI5_AGENT_PLAYBOOK.md,
