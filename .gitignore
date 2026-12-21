@@ -1,0 +1,23 @@
+# Deployment credentials — never commit. Broad patterns: `.env` does not match `.envMF4`.
+.env
+.env*
+*.env
+.envMF4
+
+# Node
+node_modules/
+npm-debug.log*
+dist/
+
+# UI5 tooling
+.ui5/
+ui5-deploy-cache/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Office lock files (source workbooks / specs open in Excel or Word)
+~$*

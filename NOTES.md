@@ -34,6 +34,18 @@ newest first. Agents: read the **Open flags** section before starting any task.
 
 ## Log
 
+### 2026-12-21 — GitLab mirror brought in line with CSR_LMI
+- Two remotes: `origin` = GitHub `ud4090v/CSR_LMI` (primary) and `gitlab` =
+  `gitlab.us.lmco.com/rms-prr-2023/ces-csr`. Push `main` to both.
+- GitLab `main` had diverged at `2477f24` with an Aug-2026 "no code yet"
+  scaffold (its own CLAUDE.md / AGENT_ONBOARDING.md / UI5_AGENT_PLAYBOOK.md,
+  README.md, `.claude/commands/onboard.md`) plus `docs/source/*` copies that
+  already exist byte-identical here (`zcsr_metadata__1_.xml` = the stale
+  `design/zcsr_metadata.xml`, flag 3). Merged with `-s ours`: GitLab history
+  kept, tree = CSR_LMI; the stale scaffold is dropped (still in history).
+- Kept one file from it: `.gitignore` (credentials `.env*`, `node_modules/`,
+  UI5 tooling, editor/OS, Office lock files) — the repo had none.
+
 ### 2026-10-27 — AI business briefing for stakeholder buy-in
 - `design/CSR_AI_Business_Briefing.pptx` (6 slides + walkthrough in speaker
   notes) and `design/CSR_AI_business_diagram.png`: business-language AI story —
