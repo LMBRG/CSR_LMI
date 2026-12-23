@@ -1,0 +1,65 @@
+/* zcsr.css — the ONLY custom styling on top of sap_horizon (CLAUDE.md §8).
+   Template color semantics: green = analyst input, yellow = evidence. */
+
+/* Green response field (sap.m.TextArea) */
+.zcsrInput.sapMTextArea .sapMInputBaseContentWrapper {
+	background: #eaf4ea;
+	border-color: #4a7c4a;
+}
+.zcsrInput.sapMTextArea .sapMInputBaseContentWrapper.sapMInputBaseDisabledWrapper,
+.zcsrInput.sapMTextArea .sapMInputBaseContentWrapper.sapMInputBaseReadonlyWrapper {
+	background: #f2f6f2;
+	border-color: #b5d6b5;
+}
+
+/* Yellow evidence area (wraps the UploadSet) */
+.zcsrAttach {
+	background: #fdf6dd;
+	border: 1px solid #a08228;
+	border-radius: 0.5rem;
+	padding: 0.25rem 0.5rem 0.5rem 0.5rem;
+}
+.zcsrAttach .sapMUSTb,
+.zcsrAttach .sapMUCNoDataPage,
+.zcsrAttach .sapMList {
+	background: transparent;
+}
+
+/* Neutral gray guidance strip (Instructions / Notes rows) */
+.zcsrComment {
+	background: #f0f2f4;
+	border-left: 0.25rem solid #3a4a5a;
+	padding: 0.5rem 0.75rem;
+	border-radius: 0 0.25rem 0.25rem 0;
+}
+
+/* Procedure card spacing */
+.zcsrCard {
+	margin-bottom: 1rem;
+}
+.zcsrCard .sapMPanelContent {
+	padding-top: 0.5rem;
+}
+
+/* KPI tile row breathing room */
+.zcsrKpis .sapMGT {
+	margin-right: 0.75rem;
+}
+
+/* Compact UploadSet empty state inside evidence areas */
+.zcsrAttach .sapMIllustratedMessage svg,
+.zcsrAttach .sapMIllustratedMessage figure {
+	display: none;
+}
+.zcsrAttach .sapMIllustratedMessage {
+	margin: 0;
+	padding: 0.25rem 0;
+}
+.zcsrAttach .sapMIllustratedMessage .sapMTitle {
+	font-size: 0.875rem;
+}
+.zcsrAttach .sapMUCNoDataPage,
+.zcsrAttach .sapMUSNoData {
+	min-height: 0;
+	padding: 0.25rem 0;
+}

@@ -127,3 +127,16 @@ newest first. Agents: read the **Open flags** section before starting any task.
   release), `QuestionSet` CRUD gated by server-computed `Editable`,
   `CopyCatalogVersion`/`ReleaseCatalogVersion` function imports, change
   documents extended to catalog writes, ACTVT 70 for catalog maintenance.
+
+### 2026-12-23 — UI5-native mockup added (`mockup-ui5/`)
+- The vanilla-HTML mockup in `mockup/` imitated Fiori with hand-rolled CSS; the shop
+  develops specifically on SAPUI5 **1.108.19**, so the client-demo mockup was rebuilt on
+  genuine sap.m controls + sap_horizon (`mockup-ui5/`). `mockup/` is kept for reference;
+  **`mockup-ui5/` is now the design reference** for the `checklist/`/`catalog/` build.
+- Still JSONModel over `data.js` (no OData); contract untouched. Serve over HTTP;
+  `?sdk=local` or an FES path overrides the CDN bootstrap (see its README).
+- Gotcha logged: controls placed in `Page.setFooter()` are destroyed by
+  `destroyFooter()` on re-render — never reuse module-scope control instances across
+  imperative re-renders ("object was destroyed" on second open). Likewise
+  `MessagePopover.openBy()` must be deferred when the anchor button turned visible in
+  the same tick.

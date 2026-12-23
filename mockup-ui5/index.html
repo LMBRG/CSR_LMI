@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>CSR Auditing — UI5 Mockup</title>
+	<!--
+	  CSR Auditing Application — interactive mockup on REAL SAPUI5 1.108.19.
+	  Every control is genuine sap.m under the sap_horizon theme; data is an
+	  in-memory JSONModel seeded from the client catalog (data.js) in place of
+	  the live ZCSR_CHECKLIST_SRV. Serve this folder with any static server
+	  (ui5 serve, VS Code Live Server, python -m http.server) and open /index.html.
+	  Append ?sdk=<url-or-path> to boot UI5 from another location (e.g. your FES:
+	  ?sdk=/sap/public/bc/ui5_ui5/resources/sap-ui-core.js).
+	-->
+	<script>
+		(function () {
+			var sdk = new URLSearchParams(window.location.search).get("sdk")
+				|| "https://ui5.sap.com/1.108.19/resources/sap-ui-core.js";
+			if (sdk === "local") { sdk = "resources/sap-ui-core.js"; }
+			document.write('<script id="sap-ui-bootstrap" src="' + sdk + '"' +
+				' data-sap-ui-theme="sap_horizon"' +
+				' data-sap-ui-libs="sap.m,sap.ui.layout"' +
+				' data-sap-ui-async="true"' +
+				' data-sap-ui-compatVersion="edge"' +
+				' data-sap-ui-resourceroots=\'{"zcsr": "./"}\'' +
+				' data-sap-ui-oninit="module:zcsr/app"><\/script>');
+		})();
+	</script>
+	<link rel="stylesheet" href="css/zcsr.css">
+	<script src="data.js"></script>
+</head>
+<body class="sapUiBody" id="content">
+</body>
+</html>
